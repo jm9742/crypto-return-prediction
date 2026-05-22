@@ -22,13 +22,13 @@ The project uses historical Bitcoin market data and constructs engineered financ
 - Rolling volume statistics
 
 ## Project Structure
-
+```text
 notebooks/
 │
 ├── 01_data_loading_cleaning.ipynb
 ├── 02_eda_feature_engineering.ipynb
 └── 03_modeling_evaluation.ipyn
-
+```
 
 ## Models Used
 
