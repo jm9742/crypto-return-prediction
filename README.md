@@ -23,7 +23,6 @@ The project uses historical Bitcoin market data and constructs engineered financ
 
 ## Project Structure
 
-```text
 notebooks/
 │
 ├── 01_data_loading_cleaning.ipynb
@@ -31,19 +30,19 @@ notebooks/
 └── 03_modeling_evaluation.ipyn
 
 
-Models Used
+## Models Used
 
 * Logistic Regression
 * Random Forest Classifier
 
-Key Findings
+## Key Findings
 
 * Minute-level Bitcoin returns are highly noisy and difficult to predict
 * Engineered quantitative features contain limited but nontrivial predictive signal
 * Logistic regression and random forest models achieved similar predictive performance
 * Model interpretation suggests weak directional predictability in short-horizon crypto markets
 
-Technologies
+## Technologies
 
 * Python
 * Pandas
@@ -51,11 +50,11 @@ Technologies
 * Scikit-learn
 * Jupyter Notebook
 
-Dataset
+## Dataset
 
 Historical BTC/USD minute-level market data sourced from Kaggle.
 
-Future Improvements
+## Future Improvements
 
 * Additional feature engineering
 * Time-series cross validation
