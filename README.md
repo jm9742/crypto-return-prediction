@@ -1,6 +1,7 @@
+
 # Crypto Return Prediction
 
-Machine learning pipeline for predicting short-term Bitcoin return direction using quantitative feature engineering and historical cryptocurrency market data.
+This project applies quantitative feature engineering and machine learning to financial time series data, exploring return predictability and signal extraction from high-frequency market data — techniques directly applicable to algorithmic trading research and quantitative risk analytics.
 
 ## Project Overview
 
@@ -46,6 +47,7 @@ notebooks/
 
 * Python
 * Pandas
+* Numpy
 * Matplotlib
 * Scikit-learn
 * Jupyter Notebook
